@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="512" height="512" rx="128" fill="#4F46E5"/>
+    
+    <!-- Book -->
+    <path d="M128 128h256v256H128V128z" fill="white"/>
+    <path d="M160 160h192v32H160v-32z" fill="#4F46E5"/>
+    <path d="M160 224h192v32H160v-32z" fill="#4F46E5"/>
+    <path d="M160 288h128v32H160v-32z" fill="#4F46E5"/>
+    
+    <!-- Graduation Cap -->
+    <path d="M256 96l-64 32v64l64 32 64-32v-64l-64-32z" fill="white"/>
+    <path d="M192 192v64l64 32 64-32v-64" fill="white"/>
+</svg> 
